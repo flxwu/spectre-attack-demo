@@ -1,3 +1,5 @@
+
+
 # Spectre Attack Demo (i5-3320M and Intel Xeon v3)
 This shows my own try of Proof of Concept Exploit demonstrating the [Spectre](https://spectreattack.com/) attack. Unfortunately, I have been able to reproduce it smoothly both on my local laptop and on my AWS Server.
 
@@ -14,7 +16,7 @@ char * secret = "This is some sample sensitive data";
 char * secret2= "This is some other sample sensitive data";
 ```
 
-I first tried it on my **local laptop running an Intel i5-3320M on Ubuntu 16.10 Yaketty**
+I first tried it on my **local laptop running an Intel i5-3320M on Ubuntu 16.10 Yakkety**
 
 ![local_cpu.png](local_cpu.png)
 
